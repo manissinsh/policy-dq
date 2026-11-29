@@ -1,0 +1,7 @@
+{
+  "name": "Block destructive shell commands",
+  "description": "Safety hook that prevents recursive deletion and formatting disk commands during implementation.",
+  "trigger": "beforeShell",
+  "blockedPatterns": ["rm -rf", "Remove-Item .* -Recurse -Force", "Format-Volume", "diskpart"],
+  "failureBehavior": "block"
+}

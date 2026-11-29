@@ -1,0 +1,9 @@
+{
+  "name": "Check Python quality after edits",
+  "description": "Runs Ruff when Python source or tests are changed.",
+  "trigger": "afterEdit",
+  "glob": "{src/**/*.py,tests/**/*.py}",
+  "command": "python -m ruff check src tests",
+  "workingDirectory": "${workspaceFolder}",
+  "failureBehavior": "report"
+}

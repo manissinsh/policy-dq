@@ -1,0 +1,8 @@
+{
+  "name": "Run policy-dq tests after implementation changes",
+  "description": "Runs pytest after source or test task execution to catch regressions.",
+  "trigger": "afterTask",
+  "command": "python -m pytest",
+  "workingDirectory": "${workspaceFolder}",
+  "failureBehavior": "report"
+}

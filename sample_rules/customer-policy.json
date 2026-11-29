@@ -1,0 +1,7 @@
+{
+  "rules": [
+    {"name": "customer_id_required", "type": "required", "field": "customer_id", "severity": "critical"},
+    {"name": "age_range", "type": "numeric_range", "field": "age", "min": 18, "max": 99, "severity": "error"},
+    {"name": "customer_id_unique", "type": "uniqueness", "field": "customer_id", "severity": "error"}
+  ]
+}

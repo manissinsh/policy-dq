@@ -1,0 +1,26 @@
+rules:
+  - name: customer_id_required
+    type: required
+    field: customer_id
+    severity: critical
+  - name: email_format
+    type: regex
+    field: email
+    pattern: "[^@]+@[^@]+\\.[^@]+"
+    severity: error
+  - name: age_range
+    type: numeric_range
+    field: age
+    min: 18
+    max: 99
+    severity: error
+  - name: customer_id_unique
+    type: uniqueness
+    field: customer_id
+    severity: error
+  - name: date_order
+    type: cross_field
+    left: end_date
+    right: start_date
+    operator: ">="
+    severity: warning

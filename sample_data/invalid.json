@@ -1,0 +1,4 @@
+[
+  {"customer_id": "", "email": "invalid-email", "age": 17, "start_date": "2026-12-31", "end_date": "2026-01-01"},
+  {"customer_id": "1002", "email": "bob@example.com", "age": 120, "start_date": "2026-01-01", "end_date": "2026-12-31"}
+]
